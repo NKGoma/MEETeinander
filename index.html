@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BR Sommerfest 2025 – Funkhaus München</title>
+  <meta name="description" content="Das BR Sommerfest 2025 im Funkhaus München – ein Sommertag voller Musik, BBQ, Spiele, Wasserrutsche und guter Laune für alle BR-Mitarbeiterinnen und Mitarbeiter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========================================
+       NAVIGATION
+       ======================================== -->
+  <nav class="site-nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="nav__inner container">
+      <div class="nav__brand">
+        <div class="br-logo" aria-label="Bayerischer Rundfunk">BR</div>
+        <span class="nav__brand-name">Sommerfest 2025</span>
+      </div>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#ueber">Über das Fest</a></li>
+        <li><a href="#programm">Programm</a></li>
+        <li><a href="#aktivitaeten">Aktivitäten</a></li>
+        <li><a href="#lounge">Musik</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========================================
+       HERO
+       ======================================== -->
+  <section id="hero" aria-label="Willkommen beim BR Sommerfest">
+
+    <!-- Animated clouds -->
+    <div class="cloud cloud-1" aria-hidden="true"></div>
+    <div class="cloud cloud-2" aria-hidden="true"></div>
+    <div class="cloud cloud-3" aria-hidden="true"></div>
+
+    <!-- Sun -->
+    <div class="sun" aria-hidden="true"></div>
+
+    <!-- Floating decorations -->
+    <div class="floating-emojis" aria-hidden="true">
+      <span>🌴</span>
+      <span>🏄</span>
+      <span>🌊</span>
+      <span>☀️</span>
+      <span>🍹</span>
+      <span>🎉</span>
+    </div>
+
+    <!-- Main content -->
+    <div class="hero__content">
+      <div class="br-logo br-logo--hero" aria-label="Bayerischer Rundfunk">BR</div>
+      <h1>BR <span class="highlight">Sommer</span>fest 2025</h1>
+      <p class="hero__sub">Funkhaus München &nbsp;·&nbsp; Samstag, [Datum folgt]</p>
+      <a href="#programm" class="btn btn--primary">Zum Programm ↓</a>
+    </div>
+
+    <!-- Wave divider to sand section -->
+    <div class="hero__wave" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path fill="#FFF8E7" d="M0,50 C180,100 360,0 540,45 C720,90 900,10 1080,50 C1260,90 1380,20 1440,55 L1440,100 L0,100 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       ÜBER DAS FEST
+       ======================================== -->
+  <section id="ueber" aria-labelledby="ueber-heading">
+    <div class="container">
+      <div class="ueber__grid">
+
+        <div class="ueber__text reveal-left">
+          <span class="section-tag">Das Fest</span>
+          <h2 id="ueber-heading">Sommer, Sonne, Funkhaus!</h2>
+          <p>
+            Einmal im Jahr gehört das Funkhaus ganz uns – und in diesem Sommer machen wir es richtig!
+            Freut euch auf einen unvergesslichen Tag voller guter Musik, knusprigem BBQ vom Grill,
+            erfrischenden Momenten an der Wasserrutsche und jeder Menge Spaß im Team.
+          </p>
+          <p>
+            Ob ihr beim Hobby Horsing-Turnier euer Renntalent beweist, bei einem kühlen Drink die
+            Lounge-Area genießt oder einfach Kolleginnen und Kollegen in entspannter Atmosphäre wiedertrefft –
+            der BR Sommerfest-Tag ist für alle dabei.
+          </p>
+
+          <div class="ueber__badges">
+            <span class="badge">🎟️ Eintritt frei</span>
+            <span class="badge">👥 Für alle BR-Mitarbeitenden</span>
+            <span class="badge">🌤️ Bei (fast) jedem Wetter</span>
+          </div>
+
+          <div class="ueber__counters">
+            <div class="counter-item">
+              <span class="counter-number" data-target="500" data-suffix="+">0+</span>
+              <span class="counter-label">Teilnehmende</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="6">0</span>
+              <span class="counter-label">Aktivitäten</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="9" data-suffix="h">0h</span>
+              <span class="counter-label">Stunden Spaß</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="3">0</span>
+              <span class="counter-label">Live-Bands</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beach illustration -->
+        <div class="ueber__illustration reveal-right" aria-hidden="true">
+          <div class="beach-scene">
+            <div class="beach-sun"></div>
+            <!-- Water waves -->
+            <div class="beach-waves">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 30" preserveAspectRatio="none">
+                <path fill="#6CB8E8" fill-opacity="0.8" d="M0,15 C50,0 100,30 150,15 C200,0 250,30 300,15 C350,0 380,20 400,15 L400,30 L0,30 Z"/>
+                <path fill="#4B9FD0" fill-opacity="0.6" d="M0,20 C60,5 120,30 180,18 C240,6 300,28 360,16 C380,12 395,22 400,20 L400,30 L0,30 Z"/>
+              </svg>
+            </div>
+            <div class="beach-sand-area"></div>
+            <div class="beach-palm">🌴</div>
+            <div class="beach-emoji-row">
+              <span>🏖️</span><span>🍹</span><span>🎵</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wave divider to white section -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#FFFFFF" d="M0,60 C240,20 480,80 720,45 C960,10 1200,70 1440,40 L1440,80 L0,80 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       PROGRAMM
+       ======================================== -->
+  <section id="programm" aria-labelledby="programm-heading" style="background: #fff; padding: 5rem 0 2rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ablauf des Tages</span>
+        <h2 id="programm-heading">Das Programm</h2>
+        <p class="section-intro">Von Mittag bis in den Abend – hier kommt der Tagesplan.</p>
+      </div>
+
+      <div class="timeline" role="list">
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">12:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">🎉</span>Einlass &amp; Begrüßung</h3>
+            <p>Die Tore öffnen sich! Holt euch euer Bändchen am Eingang, erkundet das Gelände und stoßt mit einem ersten kühlen Getränk auf den Sommer an.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">13:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">🍖</span>BBQ startet</h3>
+            <p>Die Grills glühen! Frisch gegrilltes Fleisch, Würstchen, vegetarische Spieße, knackige Salate und alle Beilagen – für jeden Geschmack ist etwas dabei.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">14:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">🐴</span>Hobby Horsing Turnier</h3>
+            <p>Der Überraschungs-Hit des Jahres! Anmeldung ab 13:30 Uhr. Wer galoppiert am schnellsten über den Parcours? Preise für die Schnellsten!</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">15:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">💦</span>Wasserrutsche freigegeben</h3>
+            <p>Wenn's heiß wird, gibt's nur eine Lösung – die große BR-Sommerfest-Rutsche! Erfrischung für Mutige und alle, die den Sommer wirklich spüren wollen.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">16:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">🎵</span>Live-Konzert – Hauptbühne</h3>
+            <p>Drei tolle Bands heizen ein – von Sommerhits über Indie-Vibes bis hin zu Beachgrooves. Die Hauptbühne im Innenhof brennt. Getränk in die Hand und tanzen!</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">18:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">🏖️</span>Lounge &amp; DJ-Set</h3>
+            <p>Das Tempo wird ruhiger, die Stimmung besser. Unser DJ übernimmt mit Chill-Out-Lounge-Beats. Liegestühle, Sonnenschirme, kalte Drinks – der perfekte Sommerabend.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal" role="listitem">
+          <div class="timeline__time">21:00</div>
+          <div class="timeline__dot-col"><div class="timeline__dot"></div></div>
+          <div class="timeline__content">
+            <h3><span class="timeline__emoji">✨</span>Großes Finale &amp; Abschluss</h3>
+            <p>Ein unvergesslicher Abend geht zu Ende – mit einem letzten gemeinsamen Toast auf den Sommer, auf BR und auf euch alle. Bis zum nächsten Mal!</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wave divider to ocean-blue section -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#0066CC" d="M0,20 C360,80 720,0 1080,60 C1260,80 1380,30 1440,50 L1440,80 L0,80 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       AKTIVITÄTEN
+       ======================================== -->
+  <section id="aktivitaeten" aria-labelledby="aktivitaeten-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag section-tag--light">Was euch erwartet</span>
+        <h2 id="aktivitaeten-heading" class="text-white">Aktivitäten</h2>
+        <p class="section-intro text-white" style="opacity:0.85">Sechs Gründe, warum ihr heute nirgendwo anders sein wollt.</p>
+      </div>
+
+      <div class="activities-grid">
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">🎵</span>
+          <h3>Live-Konzert</h3>
+          <p>Drei fantastische Bands spielen live auf der Hauptbühne im Innenhof. Von Sommerhits bis Indie-Vibes – für jeden Musikgeschmack ist etwas dabei.</p>
+          <span class="activity-card__badge">Ab 16:00 Uhr</span>
+        </div>
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">🍖</span>
+          <h3>BBQ &amp; Kulinarik</h3>
+          <p>Frisch vom Grill: saftige Steaks, Würstchen, vegetarische Spieße, Corn on the Cob und alle Beilagen. Essen macht glücklich – besonders im Sommer.</p>
+          <span class="activity-card__badge">Ab 13:00 Uhr</span>
+        </div>
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">💦</span>
+          <h3>Wasserrutsche</h3>
+          <p>Die große Sommerfest-Attraktion! Wenn die Temperaturen klettern, gibt es nur eine Richtung: runter die Rutsche! Badesachen nicht vergessen.</p>
+          <span class="activity-card__badge">Ab 15:00 Uhr</span>
+        </div>
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">🎮</span>
+          <h3>Spiele &amp; Aktionen</h3>
+          <p>Beachvolleyball, Tischtennis, Bocce, Riesenjenga und noch mehr. Im Spielbereich ist für kleine und große Kinder für den ganzen Tag gesorgt.</p>
+          <span class="activity-card__badge">Den ganzen Tag</span>
+        </div>
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">🐴</span>
+          <h3>Hobby Horsing</h3>
+          <p>Habt ihr schon vom neuesten Sport-Trend gehört? Beim Hobby Horsing-Turnier könnt ihr euer Reittalent beweisen. Anmeldung ab 13:30 Uhr – Preise warten!</p>
+          <span class="activity-card__badge">Turnier um 14:00</span>
+        </div>
+
+        <div class="activity-card reveal">
+          <span class="activity-card__icon">🏖️</span>
+          <h3>Lounge-Area</h3>
+          <p>Einfach ankommen, entspannen und den Sommer genießen. Liegestühle, Sonnenschirme, ein kühler Drink und sanfte Lounge-Musik. Hier ist der beste Platz der Welt.</p>
+          <span class="activity-card__badge">Den ganzen Tag</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wave divider to sand section -->
+    <div class="wave-divider" style="margin-top: 4rem;" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#FFF8E7" d="M0,50 C300,10 600,80 900,40 C1100,15 1300,65 1440,35 L1440,80 L0,80 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       LOUNGE MUSIK
+       ======================================== -->
+  <section id="lounge" aria-labelledby="lounge-heading">
+    <div class="container container--narrow">
+      <div class="section-header reveal" style="text-align:center;">
+        <span class="section-tag">Soundtrack des Sommers</span>
+        <h2 id="lounge-heading">Lounge Musik</h2>
+        <p class="section-intro" style="margin: 0 auto 2rem;">
+          Schon mal reinhören – genau das ist die Stimmung, die euch erwartet. 🌊
+        </p>
+      </div>
+      <div class="video-wrapper reveal">
+        <iframe
+          src="https://www.youtube.com/embed/6TNCgGExNuE?list=RD6TNCgGExNuE&start_radio=1"
+          title="BR Sommerfest Lounge Playlist"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Wave divider to white section -->
+    <div class="wave-divider" style="margin-top: 4rem;" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#FFFFFF" d="M0,30 C240,80 480,0 720,50 C960,100 1200,15 1440,45 L1440,80 L0,80 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       LOCATION
+       ======================================== -->
+  <section id="location" aria-labelledby="location-heading" style="background: #fff; padding: 5rem 0 2rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Wo es stattfindet</span>
+        <h2 id="location-heading">Location: Funkhaus München</h2>
+        <p class="section-intro">Unser Zuhause für diesen besonderen Tag – mitten im Herzen Münchens.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-cards reveal-left">
+
+          <div class="location-card">
+            <span class="location-card__icon">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              <p>Bayerischer Rundfunk<br>Rundfunkplatz 1<br>80335 München</p>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <span class="location-card__icon">🚌</span>
+            <div>
+              <strong>Anreise mit ÖPNV</strong>
+              <p>U-Bahn: Josephsplatz (U2)<br>Tram: Marsstraße (12, 16, 17)<br>S-Bahn: Hauptbahnhof (alle Linien)</p>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <span class="location-card__icon">🅿️</span>
+            <div>
+              <strong>Parken</strong>
+              <p>Begrenzte Mitarbeiterparkplätze vorhanden. Wir empfehlen die Anreise mit öffentlichen Verkehrsmitteln oder dem Fahrrad.</p>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <span class="location-card__icon">🚲</span>
+            <div>
+              <strong>Fahrrad</strong>
+              <p>Fahrradabstellplätze sind am Eingang Rundfunkplatz reichlich vorhanden. Kommt entspannt mit dem Rad!</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="map-wrapper reveal-right">
+          <iframe
+            src="https://www.google.com/maps?q=Bayerischer+Rundfunk+Rundfunkplatz+1+80335+M%C3%BCnchen&output=embed"
+            title="Karte: Funkhaus München, Rundfunkplatz 1"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave divider to footer -->
+    <div class="wave-divider" style="margin-top: 4rem;" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#004A99" d="M0,40 C360,0 720,80 1080,35 C1200,15 1350,60 1440,30 L1440,80 L0,80 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+  <footer class="site-footer" aria-label="Fußzeile">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <div class="br-logo br-logo--footer" aria-label="Bayerischer Rundfunk">BR</div>
+        <div class="footer__brand-info">
+          <h3>Bayerischer Rundfunk</h3>
+          <p>Rundfunkplatz 1 · 80335 München</p>
+        </div>
+      </div>
+
+      <div class="footer__meta">
+        <p class="footer__internal">🔒 Internes BR-Event</p>
+        <p>Nur für Mitarbeiterinnen und Mitarbeiter<br>des Bayerischen Rundfunks</p>
+        <p style="margin-top: 0.8rem;">&copy; 2025 Bayerischer Rundfunk</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
