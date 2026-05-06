@@ -103,7 +103,7 @@ p { font-size: clamp(0.95rem, 1.5vw, 1.05rem); }
   display: flex;
   align-items: center;
   justify-content: center;
-  letter-spacing: -0.5px;
+  letter-spacing: -1px;
   flex-shrink: 0;
 }
 .br-logo--hero {
